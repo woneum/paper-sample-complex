@@ -29,7 +29,7 @@ extra.apply {
 
         if (group == "org.jetbrains.kotlin" && version == null) {
             version = getKotlinPluginVersion()
-        } else if (dependency is ProjectDependency && dependency.dependencyProject == projectApi) {
+        } else if (dependency is ProjectDependency && rootProject.project(dependency.path) == projectApi) {
             name = projectCore.name
         }
 

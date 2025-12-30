@@ -1,9 +1,9 @@
-package io.github.monun.sample.v1_20_1.internal
+package io.github.monun.sample.v1_21_10.internal
 
 import io.github.monun.sample.internal.Version
 import net.minecraft.server.MinecraftServer
 import org.bukkit.Bukkit
-import org.bukkit.craftbukkit.v1_20_R1.CraftServer
+import org.bukkit.craftbukkit.CraftServer
 
 class NMSVersion : Version {
     override val value: String
